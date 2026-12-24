@@ -1,0 +1,6 @@
+{
+  "name": "AegisVault",
+  "description": "Institutional ERC-4337 & ERC-7579 smart account governance dashboard, policy hook simulator, P-256 Guardian approval console, and SDK blueprint inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
